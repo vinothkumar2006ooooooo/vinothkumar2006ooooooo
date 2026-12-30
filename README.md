@@ -86,7 +86,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=151515&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vinothkumar&bg_color=151515&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true"/>
 
 </div>
 
